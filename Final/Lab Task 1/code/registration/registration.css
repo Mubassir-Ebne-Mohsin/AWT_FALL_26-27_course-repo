@@ -1,0 +1,317 @@
+/* Simple Navigation Bar */
+.reg-wrapper {
+  min-height: 100vh;
+}
+
+.reg-navbar {
+  background-color: #f2f2f2;
+  border-bottom: 1px solid #cccccc;
+}
+
+.reg-navbar-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.reg-brand {
+  font-size: 18px;
+  font-weight: bold;
+  color: #111111;
+  text-decoration: none;
+}
+
+.reg-nav-links {
+  display: flex;
+  gap: 16px;
+}
+
+.reg-nav-link {
+  color: #0055aa;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.reg-nav-link:hover {
+  text-decoration: underline;
+}
+
+.reg-main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px 20px;
+}
+
+/* Basic Sections & Text */
+.card {
+  border: 1px solid #cccccc;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+  background-color: #ffffff;
+}
+
+.page-title {
+  font-size: 22px;
+  margin: 0 0 6px 0;
+}
+
+.page-subtitle {
+  font-size: 14px;
+  color: #444444;
+  margin: 0 0 12px 0;
+}
+
+.section-title {
+  font-size: 17px;
+  margin: 0 0 10px 0;
+}
+
+/* Student Info */
+.student-bar {
+  border: 1px solid #cccccc;
+  background-color: #fafafa;
+  padding: 10px 14px;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.student-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.completed-tags {
+  margin-left: 6px;
+}
+
+.tag {
+  display: inline-block;
+  border: 1px solid #bbbbbb;
+  background-color: #f0f0f0;
+  padding: 1px 6px;
+  margin-right: 4px;
+  font-size: 13px;
+}
+
+/* Tables */
+.table-wrap {
+  overflow-x: auto;
+}
+
+.rules-table,
+.course-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.rules-table th,
+.rules-table td,
+.course-table th,
+.course-table td {
+  border: 1px solid #cccccc;
+  padding: 6px 8px;
+  text-align: left;
+}
+
+.rules-table th,
+.course-table th {
+  background-color: #f2f2f2;
+}
+
+.course-code-link {
+  color: #0055aa;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.course-code-text {
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+/* Plain Buttons */
+.home-actions {
+  margin-top: 14px;
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 6px 12px;
+  font-size: 14px;
+  border: 1px solid #888888;
+  background-color: #eeeeee;
+  color: #111111;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #e0e0e0;
+}
+
+.btn-primary {
+  background-color: #0055aa;
+  border-color: #004488;
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background-color: #004488;
+}
+
+.btn-take {
+  padding: 4px 10px;
+  font-size: 13px;
+}
+
+.btn-drop {
+  padding: 3px 8px;
+  font-size: 13px;
+  color: #a00000;
+  border-color: #cc8888;
+  background-color: #fff5f5;
+}
+
+.btn-drop:hover {
+  background-color: #ffe5e5;
+}
+
+/* Simple Status Labels */
+.badge {
+  font-size: 13px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.badge-full {
+  color: #b91c1c;
+}
+
+.badge-open {
+  color: #166534;
+}
+
+.badge-eligible {
+  color: #166534;
+}
+
+.badge-ineligible {
+  color: #b91c1c;
+}
+
+/* Detail Page */
+.detail-card {
+  max-width: 680px;
+}
+
+.detail-list {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  row-gap: 8px;
+  column-gap: 12px;
+  margin: 12px 0 16px 0;
+  font-size: 14px;
+}
+
+.detail-label {
+  font-weight: bold;
+}
+
+/* Message Area */
+.message-box {
+  padding: 8px 12px;
+  margin-bottom: 12px;
+  border: 1px solid #cccccc;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.message-success {
+  background-color: #e6f4ea;
+  border-color: #2e7d32;
+  color: #1b5e20;
+}
+
+.message-error {
+  background-color: #fdecea;
+  border-color: #c62828;
+  color: #b71c1c;
+}
+
+.message-neutral {
+  background-color: #f7f7f7;
+  color: #333333;
+  font-weight: normal;
+}
+
+/* Register Two-Column Layout */
+.register-grid {
+  display: grid;
+  grid-template-columns: 1.85fr 1fr;
+  gap: 16px;
+  align-items: start;
+}
+
+.registered-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #cccccc;
+  padding-bottom: 8px;
+  margin-bottom: 10px;
+}
+
+.credit-summary {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.registered-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.registered-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 8px;
+  border: 1px solid #dddddd;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.registered-item-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.registered-item-code {
+  font-weight: bold;
+}
+
+.registered-item-name {
+  font-size: 13px;
+  color: #444444;
+}
+
+.empty-state {
+  font-size: 14px;
+  color: #555555;
+  margin: 8px 0;
+}
+
+@media (max-width: 900px) {
+  .register-grid {
+    grid-template-columns: 1fr;
+  }
+}
